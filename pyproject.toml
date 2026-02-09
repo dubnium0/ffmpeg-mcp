@@ -1,0 +1,12 @@
+[project]
+name = "ffmpeg-mcp"
+version = "1.0.0"
+description = "Advanced FFmpeg MCP Server - Video/Audio processing via Model Context Protocol"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+ffmpeg-mcp = "server:main"
